@@ -13,3 +13,4 @@ A Python program that calculates the hypotenuse of a right triangle using the Py
 - Error handling for invalid inputs
 - Clear display of results
 - Educational tool for learning geometry
+
